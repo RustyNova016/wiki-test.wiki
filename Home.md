@@ -1,3 +1,3 @@
 Welcome to the wiki-test wiki!
 
-see: [test 2]
+see: <https://github.com/RustyNova016/wiki-test/wiki/test-2>
